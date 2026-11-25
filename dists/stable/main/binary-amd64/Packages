@@ -1,17 +1,17 @@
 Package: zellij
-Version: 0.46.0
+Version: 0.46.1
 Architecture: amd64
 Homepage: https://zellij.dev
 Maintainer: Aram Drevekenin <aram@poor.dev>
-Installed-Size: 86970
+Installed-Size: 87917
 Depends: libc6 (>= 2.39), zlib1g (>= 1:1.1.4)
 Priority: optional
 Section: utils
-Filename: pool/main/z/zellij/zellij_0.46.0_amd64.deb
-Size: 27655700
-SHA256: 08a6e81588f2c5af52bb30d4efbe762f22002c09392c796ca8b405a3e59f5b6b
-SHA1: 310e0181f69423e64c2f117f547f2de825364a42
-MD5sum: da720e933548d7e8840395fd0e86e196
+Filename: pool/main/z/zellij/zellij_0.46.1_amd64.deb
+Size: 27974284
+SHA256: 5c2b1f638984140ce2a1eb2661c14f8e791982d25d788bdd82ef93948213e3e6
+SHA1: c066d3c17395c75cd74a0231cd8fc09dea1d47a4
+MD5sum: 64f0c19f8f7c079a233074aa2558b41e
 Description: A terminal workspace with batteries included
  <h1 align="center">
    <br>
@@ -65,6 +65,16 @@ Description: A terminal workspace with batteries included
  height="30"
  src="https://github.com/user-attachments/assets/d92b43d1-e009-4c73-a238-e96ffee3a9e0"
  alt="codo.tech logo"></picture></a>
+ </p>
+ <p align="center">
+   <a href="https://serpapi.com/?utm_source=zellij"><picture><source
+ media="(prefers-color-scheme: dark)"
+ srcset="assets/sponsors/serpapi-logo-white.svg"><img height="30"
+ src="assets/sponsors/serpapi-logo.svg" alt="SerpApi logo"></picture></a>
+   <br>
+   <sub><a href="https://serpapi.com/?utm_source=zellij">SerpApi</a> is the
+ world's leading provider of search data, pioneering APIs that turn search
+ engine results into structured, developer-ready information.</sub>
  </p>
  .
  # What is this?

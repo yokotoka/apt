@@ -5,34 +5,34 @@ Origin: yokotoka
 Label: yokotoka
 Suite: stable
 Codename: stable
-Date: Thu, 12 Nov 2026 03:40:25 UTC
+Date: Wed, 25 Nov 2026 03:40:16 UTC
 Architectures: amd64 arm64
 Components: main
 MD5Sum:
- 8cb7bd77b5a418bc91edb78023afd480 7699 main/binary-amd64/Packages
- 5f9f40233c5e61f0691293197a279c1b 3417 main/binary-amd64/Packages.gz
+ 28428c0735dbdb312f21d22edf0708c2 8199 main/binary-amd64/Packages
+ bda3bab7f7243b53d62b1144d74c889e 3563 main/binary-amd64/Packages.gz
  8f70ece663a9ca90b71a127497a523ed 85 main/binary-amd64/Release
- de91b0601006f7648a24520549fbc075 7699 main/binary-arm64/Packages
- 81eae90d52e2c0cf27f478386994587f 3411 main/binary-arm64/Packages.gz
+ 131bf2735ddac0147c323dc417b85493 8199 main/binary-arm64/Packages
+ dc92f616efd0e2d3456f0b4129f41110 3565 main/binary-arm64/Packages.gz
  7f9e9ff16d692f7b0aff9b4aa1523da9 85 main/binary-arm64/Release
 SHA1:
- ee158a368ef8526bbf0a58ec7466dc3a5bf76857 7699 main/binary-amd64/Packages
- 99636eeadf7e503486b663602561b7f8ef9b725c 3417 main/binary-amd64/Packages.gz
+ 53a58d584cfae9b2609f616c2d49eb8f9e579f44 8199 main/binary-amd64/Packages
+ 12610d157cbcc968110c5ba53aa1d64bd2aa44eb 3563 main/binary-amd64/Packages.gz
  51609c65240bb789ed8a6ecc3e18fbe38b8bfc41 85 main/binary-amd64/Release
- b89f7ddc6c9da1ee131adaeebf8c216d62bd1aa7 7699 main/binary-arm64/Packages
- 15968f7a1efc62a614b070306ce943e09974c5ba 3411 main/binary-arm64/Packages.gz
+ 2885a0d6637d4c5ceb9840be34783fb13a337668 8199 main/binary-arm64/Packages
+ 8c214450c70688de777875b7b92e76ed2156c567 3565 main/binary-arm64/Packages.gz
  d3186bcd05cb7605385d1b730a5788bb77234015 85 main/binary-arm64/Release
 SHA256:
- 0d5fdde7b35d8ee0f4d80b20d67b5726dc9ce6f06c62f21e33b15706a3192e6b 7699 main/binary-amd64/Packages
- eeadefbe5a7ab0ff7d728a5800d7aa4edd45472df01267b1f394f1803b606d5e 3417 main/binary-amd64/Packages.gz
+ 8ad8346f43b3625f19c89e915422509c73df94542e257e277fe3634f04c54815 8199 main/binary-amd64/Packages
+ 6ff5ced51f4961699900cacbdae4b9efab7be7a317bea7a632f37107c6c5b05f 3563 main/binary-amd64/Packages.gz
  4534bac7efbac1d8dfb68e90e324c8c36dd4e22fe3a0eb480ca01d6c09f6474d 85 main/binary-amd64/Release
- 30680fad817997a357312354776f88f4ea02ee2a0e9be61838c261e13fd40908 7699 main/binary-arm64/Packages
- c92633c25871efcada4e97a651985702958b9e69cae78d6310c5d3b791c7417c 3411 main/binary-arm64/Packages.gz
+ c95ff43299b05f2dcfa00504f1eb29ddd4ba8a208d13cbe3b89ee348dee3cc57 8199 main/binary-arm64/Packages
+ b7735b2e23544eab163b39bcf02855d1fe7dfa4fd772de83f4bf9a31080d5ece 3565 main/binary-arm64/Packages.gz
  8b31bcd6c3d0b2cfd56310ddd30b4d3f3a091f768b2d6872432634f87b8ffa40 85 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTS9DV7jBdzibS26IDtUGONfaa/qgUCavU1KQAKCRDtUGONfaa/
-qiCYAQCi3FDAUQJBdorcAA9KXuWcbGEwaLxt5aeM1TD7rA8DDgD/a5bVW3bTS0dx
-MSGsy5SeXsBzsNIoaJk/SlnvfEOwYQc=
-=4tnC
+iHUEARYKAB0WIQTS9DV7jBdzibS26IDtUGONfaa/qgUCawZYoAAKCRDtUGONfaa/
+qtVFAQCQvcOuUzkwoDjjA8BzpoFSFbDPZdEULCSGODL4CcSfQQD/QN6RaxUCMspm
+YCJ8wFu0jQ1IZdwAQ0aiqXMUjIuOJww=
+=UfrD
 -----END PGP SIGNATURE-----
