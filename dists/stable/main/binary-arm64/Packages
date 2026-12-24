@@ -1,17 +1,17 @@
 Package: zellij
-Version: 0.46.1
+Version: 0.46.2
 Architecture: arm64
 Homepage: https://zellij.dev
 Maintainer: Aram Drevekenin <aram@poor.dev>
-Installed-Size: 79899
+Installed-Size: 80091
 Depends: libc6 (>= 2.39), zlib1g (>= 1:1.1.4)
 Priority: optional
 Section: utils
-Filename: pool/main/z/zellij/zellij_0.46.1_arm64.deb
-Size: 26453344
-SHA256: dd6997a7a7f955a1f161bd98e637ecd16dfc7c6491c218d719590b57a45a4801
-SHA1: 1cf7c90843ca2248c3dd31fb46d5abbefdcc2042
-MD5sum: b556d48aad77150a39cadc65b0e28f72
+Filename: pool/main/z/zellij/zellij_0.46.2_arm64.deb
+Size: 26560916
+SHA256: e68a2005efa70e633b06906f4d0bfa629e0a4e919374e3a0453cc4ac5de1d71d
+SHA1: 27931682c9591afae9257f93fbb891b548a74e80
+MD5sum: 360ecfb3c9fe8a0ff865abf044740861
 Description: A terminal workspace with batteries included
  <h1 align="center">
    <br>
@@ -192,9 +192,6 @@ Description: A terminal workspace with batteries included
  MIT
  .
  ## Sponsored by
- <a href="https://terminaltrove.com/"><img
- src="https://avatars.githubusercontent.com/u/121595180?s=200&v=4"
- width="80px"></a>
  <a href="https://github.com/redcathode"><img
  src="https://avatars.githubusercontent.com/u/75963592?s=200&v=4"
  width="80px"></a>
